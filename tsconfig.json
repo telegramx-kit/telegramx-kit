@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@telegramx/ui": ["packages/telegramx-ui/src"],
+      "@telegramx/telegraf": ["packages/telegramx-telegraf/src"]
+    }
+  },
+  "include": ["packages/*/src"]
+}

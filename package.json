@@ -1,0 +1,11 @@
+{
+  "name": "telegramx-kit",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "typescript": "^5.2.0",
+    "ts-node": "^11.0.0"
+  }
+}
